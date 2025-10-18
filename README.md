@@ -1,5 +1,7 @@
 # Gator
 
+Hello from PyBay 2025!
+
 The Mamba Navigator, a Web UI for managing conda environments
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/mamba-org/gator/master?urlpath=lab)
